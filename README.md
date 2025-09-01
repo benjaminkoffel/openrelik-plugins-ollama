@@ -4,7 +4,7 @@ This package provides two LLM Provider plugins for OpenRelik that integrate with
 
 ## OllamaMonomodalLLMProvider
 
-The monomodal provider assumes that all content is text. If files are provided along with the prompt that will be decoded using either the default encoding or that defined in settings and then concatenated to the prompt. Each file will be encapsulated with a marker currently, this is `<FILE>...</FILE>`.
+The monomodal provider assumes that all content is text. If files contents are provided along with a prompt, they will be decoded using either the default encoding or that configured in settings and then concatenated to the prompt. Each file will be encased within a marker currently, this is `<FILE>...</FILE>`.
 
 ## OllamaMultimodalLLMProvider
 
