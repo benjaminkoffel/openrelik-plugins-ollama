@@ -1,0 +1,3 @@
+[project]
+name = "openrelik-plugins-ollama"
+version = "0.1.0"
